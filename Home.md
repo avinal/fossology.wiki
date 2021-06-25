@@ -35,5 +35,21 @@ or with ninja
     cmake .. -GNinja
     ninja -j<no-of-parallel-process> # default is 10
 ```
-4. Some targets are not build by default, you can manually trigger their build by running `make ,target-name>` or `ninja <target-name>`. You can list all the targets by running `make help` or `ninja -t targets`. 
+
+4. Or you can directly run following command to build and install
+```bash
+    mkdir build && cd build
+    cmake .. # default on most systems is make
+    make install -j<no-of-parallel-process> # default is zero
+```
+
+or with ninja
+```bash
+    mkdir build && cd build
+    cmake .. -GNinja
+    ninja install -j<no-of-parallel-process> # default depends on system (10+ generally)
+```
+**NOTE:** The targets will be installed in the `~/Desktop/fosstest` directory. To change that run the configuration step with `-DCMAKE_INSTALL_PREFIX=<your-install-path>` option
+
+5. Some targets are not build by default, you can manually trigger their build by running `make ,target-name>` or `ninja <target-name>`. You can list all the targets by running `make help` or `ninja -t targets`. 
 
