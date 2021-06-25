@@ -10,19 +10,19 @@ https://github.com/avinal/fossology/tree/avinal/feat/cmake-buildsystem
 - https://github.com/fossology/fossology/discussions/1931
 - https://github.com/fossology/fossology/issues/1913
 
-## Test the new system (only gcc with make and ninja tested for now)
+## Test the new system (only GCC with make and ninja tested for now)
 
 1. Install CMake if you haven't already (minimum 3.10 required)
 
 ```bash
     sudo apt install cmake # for debian based systems
 ```
-2. checkout this branch (avinal/feat/cmake-buildsystem) inside fossology repo
+2. check out this branch (avinal/feat/cmake-buildsystem) inside fossology repo
 
 ```bash
     git checkout avinal/feat/cmake-buildsystem
 ```
-3. Run following commands in succession
+3. Run the following commands in succession
 ```bash
     mkdir build && cd build
     cmake .. # default on most systems is make
@@ -51,5 +51,7 @@ or with ninja
 ```
 **NOTE:** The targets will be installed in the `~/Desktop/fosstest` directory. To change that run the configuration step with `-DCMAKE_INSTALL_PREFIX=<your-install-path>` option
 
-5. Some targets are not build by default, you can manually trigger their build by running `make ,target-name>` or `ninja <target-name>`. You can list all the targets by running `make help` or `ninja -t targets`. 
+5. Some targets are not build by default, you can manually trigger their build by running `make ,target-name>` or `ninja <target-name>`. You can list all the targets by running `make help` or `ninja -t targets`.  
+
+6. You can also use [CMake EXtension for VS Code](https://code.visualstudio.com/docs/cpp/cmake-linux) for seamlessly populating and building targets. Can also use gitpod.io for quick setup
 
