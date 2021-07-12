@@ -49,7 +49,7 @@ or with ninja
     cmake .. -GNinja
     ninja install -j<no-of-parallel-process> # default depends on system (10+ generally)
 ```
-**NOTE:** The targets will be installed in the `~/Desktop/fosstest` directory. To change that run the configuration step with `-DCMAKE_INSTALL_PREFIX=<your-install-path>` option
+**NOTE:** The targets will be installed in the `/usr/local` directory. To change that please change this line https://github.com/avinal/fossology/blob/ef82e6d6522e941441e3873b9b35acb1847d1da2/cmake/SetDefaults.cmake#L63 to your preferred installation directory.
 
 5. Some targets are not build by default, you can manually trigger their build by running `make ,target-name>` or `ninja <target-name>`. You can list all the targets by running `make help` or `ninja -t targets`.  
 
