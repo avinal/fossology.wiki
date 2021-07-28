@@ -51,7 +51,11 @@ or with ninja
 ```
 **NOTE:** The targets will be installed in the `/usr/local` directory. To change that please change this line https://github.com/avinal/fossology/blob/ef82e6d6522e941441e3873b9b35acb1847d1da2/cmake/SetDefaults.cmake#L63 to your preferred installation directory.
 
-5. Some targets are not built by default, you can manually trigger their build by running `make ,target-name>` or `ninja <target-name>`. You can list all the targets by running `make help` or `ninja -t targets`.  
+5. Some targets are not built by default, you can manually trigger their build by running `make ,target-name>` or `ninja <target-name>`. You can list all the targets by running `make help` or `ninja -t targets`.
+
+7. For packaging run `make package` or `ninja package` or simply `cpack` will do the job.
+
+8. Testing configurations are not built by default. please use `-DTESTING=ON` flag at configure time. Prefer testing inside a particular agent itself, overall testing is not implemented yet.
 
 6. You can also use [CMake EXtension for VS Code](https://code.visualstudio.com/docs/cpp/cmake-linux) for seamlessly populating and building targets. Can also use gitpod.io for quick setup
 
