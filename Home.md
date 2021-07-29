@@ -59,3 +59,19 @@ or with ninja
 
 6. You can also use [CMake EXtension for VS Code](https://code.visualstudio.com/docs/cpp/cmake-linux) for seamlessly populating and building targets. Can also use gitpod.io for quick setup
 
+
+## What is Working
+
+- Builds all the agents except ninka, demomode, example_wc_agent, regexscan, I have added the initial configuration for them but haven't updated with the latest progress.
+- Installs a working FOSSology instance
+- Both `Unix Makefiles` and `Ninja` generators are tested and working
+- You can use parallel build jobs to build faster *(approx 100% faster)*
+- Each agent can be separately built and installed. Single targets can also be compiled
+- Packaging is working (WIP)
+
+
+## Known bugs
+
+- Coverage builds may or may not work for all agents
+- Symbolic links are not included in the packages
+- There are some redundant files being installed
